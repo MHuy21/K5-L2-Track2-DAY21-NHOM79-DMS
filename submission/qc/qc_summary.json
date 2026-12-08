@@ -1,0 +1,48 @@
+{
+  "before": {
+    "decision": "Hold",
+    "reasons": [
+      "no adjudicated reference / gold for the sample"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1429,
+        "confirmed_errors": 83,
+        "rate": 0.05808257522743177
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 200,
+        "rate": 0.3333333333333333
+      },
+      "B_events": {
+        "n": 5,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      }
+    }
+  },
+  "after": {
+    "decision": "Hold",
+    "reasons": [
+      "coverage insufficient or review not complete"
+    ],
+    "rates": {
+      "A_state_frames": {
+        "n": 1429,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      },
+      "A_landmark_points": {
+        "n": 600,
+        "confirmed_errors": 26,
+        "rate": 0.043333333333333335
+      },
+      "B_events": {
+        "n": 5,
+        "confirmed_errors": 0,
+        "rate": 0.0
+      }
+    }
+  }
+}

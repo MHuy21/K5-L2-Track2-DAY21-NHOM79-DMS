@@ -1,0 +1,10 @@
+# Lượt 1 (trước khi sửa). Mẫu số: qc/before/summary.json -> units_checked.
+# State: 83 frame c2 (64-98 eye_left; 155-177 và 206-230 head).
+# Landmark: 200 điểm (4 ảnh c2 thiếu face box và group; 5 điểm lông mày f261 nằm trong số này).
+layers:
+  - {name: A_state_frames, sample_n: 1429, confirmed_errors: 83}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 200, systemic: true}
+  - {name: B_events, sample_n: 5, confirmed_errors: 0, critical_unresolved: 0}
+permission_ok: true
+reference_ok: false       # lượt 1: chưa phân xử bất đồng c1
+review_complete: false

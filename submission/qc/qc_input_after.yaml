@@ -1,0 +1,10 @@
+# Sau khi sửa và phân xử. Mẫu số: qc/after/summary.json -> units_checked.
+# Landmark còn lại: 26 điểm (mắt và lông mày ảnh g03-c2r chưa vào group nên export coi là thiếu).
+layers:
+  - {name: A_state_frames, sample_n: 1429, confirmed_errors: 0}
+  - {name: A_landmark_points, sample_n: 600, confirmed_errors: 26}
+  - {name: B_events, sample_n: 5, confirmed_errors: 0, critical_unresolved: 0}
+permission_ok: true
+reference_ok: true        # đã phân xử bất đồng state c1 (report.md mục 4)
+review_complete: true
+coverage_ok: false        # g03-c2r thiếu 4 cụm trong export (MISSING_POINT_ID)

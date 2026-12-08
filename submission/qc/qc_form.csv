@@ -1,0 +1,55 @@
+﻿layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g03-c1,,pass,,check after: không có SCHEMA/EYE_AGGREGATE flag ở c1,M1,2026-12-08,1cd8a9d3deb2
+A,A2,g03-c1,,pass,,"Đồng thuận eye 98,7% (kappa 0,95); bất đồng 70, 188-193, 237-241 đã xem lại, giữ bản chính",M1,2026-12-08,1cd8a9d3deb2
+A,A3,g03-c1,,n/a,,c1 không có kính/khẩu trang/che khuất,M1,2026-12-08,1cd8a9d3deb2
+A,A4,g03-c1,,pass,,manifest modality=synthetic_rgb,M1,2026-12-08,1cd8a9d3deb2
+A,A5,g03-c1,,pass,,188-193 review_reason=asymmetric; 466-479 partial_event,M1,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c1,,pass,,"3 ảnh: face box + 7 cụm cùng group, check after không có flag cấu trúc",M1,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c1,,pass,,"So trực tiếp với bản r2: 142/150 điểm lệch <=5 px, tối đa 7,2 px",M1,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c1,,pass,,"role=driver, driver_id=drv-g03, permission perm-synth-0001",M1,2026-12-08,1cd8a9d3deb2
+B,B1,g03-c1,,pass,,events.csv: 18-33 và 466-479 nằm trong 0-479,M1,2026-12-08,1cd8a9d3deb2
+B,B2,g03-c1,,pass,,18-33 đủ 16 frame; 71-85 (15) và 126-154 (29) không tạo event,M1,2026-12-08,1cd8a9d3deb2
+B,B3,g03-c1,,pass,,"eyes_closed true từ 18, false từ 34; state của bản r2 cho cùng đoạn",M1,2026-12-08,1cd8a9d3deb2
+B,B4,g03-c1,,pass,,"Đoạn eye=closed của bản r2 trùng 18-33, 71-85, 466-479",M1,2026-12-08,1cd8a9d3deb2
+B,B5,g03-c1,,pass,,check after: không có flag chồng event,M1,2026-12-08,1cd8a9d3deb2
+B,B6,g03-c1,,pass,,466-479 pending (partial_event),M1,2026-12-08,1cd8a9d3deb2
+B,B7,g03-c1,,pass,,"events.csv sinh từ exports/after, guideline dms-lab-v1.1",M1,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c1r,,pass,,face box + 7 cụm cùng group; 13 điểm occluded/pose,M1,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c1r,,pass,,"Mặt nghiêng, vị trí ước lượng được (VISIBILITY_MIN false_positive); không có người gán độc lập",M1,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c1r,,pass,,"role=driver; permission lapa-licence-teaching, không commit ảnh",M1,2026-12-08,1cd8a9d3deb2
+A,A1,g03-c2,,pass,,check after: không còn EYE_AGGREGATE_MISMATCH / UNKNOWN_NO_REASON,M1,2026-12-08,1cd8a9d3deb2
+A,A2,g03-c2,,pass,,64-98 đã sửa eye_left=open,M1,2026-12-08,1cd8a9d3deb2
+A,A3,g03-c2,,n/a,,c2 không có kính/khẩu trang; 53-63 mặt không thấy nên track outside,M1,2026-12-08,1cd8a9d3deb2
+A,A4,g03-c2,,pass,,"manifest modality=simulated_gray, không ghi là NIR",M1,2026-12-08,1cd8a9d3deb2
+A,A5,g03-c2,,pass,,check after: không còn unknown thiếu lý do,M1,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c2,,pass,,3 ảnh tổng hợp đã có face box và group (BAD_GROUP fixed),M1,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c2,,pass,,"Lông mày f261 đã kéo lại 9,8 px (MANUAL-c2-brow-261)",M1,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c2,,pass,,"role=driver, driver_id=drv-g03, permission perm-synth-0001",M1,2026-12-08,1cd8a9d3deb2
+B,B1,g03-c2,,pass,,events.csv: phone 99-128,M1,2026-12-08,1cd8a9d3deb2
+B,B2,g03-c2,,pass,,phone 99-128 đủ 30 frame,M1,2026-12-08,1cd8a9d3deb2
+B,B3,g03-c2,,pass,,"phone true từ 99, false từ 129",M1,2026-12-08,1cd8a9d3deb2
+B,B4,g03-c2,,pass,,"Review state c2, không thấy đoạn phone/yawn/nhắm mắt khác; không có người gán độc lập",M1,2026-12-08,1cd8a9d3deb2
+B,B5,g03-c2,,pass,,check after: không có flag chồng event,M1,2026-12-08,1cd8a9d3deb2
+B,B6,g03-c2,,pass,,53-63 outside nên event unknown,M1,2026-12-08,1cd8a9d3deb2
+B,B7,g03-c2,,pass,,"events.csv sinh từ exports/after, guideline dms-lab-v1.1",M1,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c2r,,fail,BAD_GROUP-b49e41ad68,"4 cụm mắt/lông mày chưa vào group: BAD_GROUP, MISSING_POINT_ID",M1,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c2r,,n/a,,26 điểm outside/glasses theo quyết định M2 (MANUAL-c2r-outside); không đánh giá vị trí,M1,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c2r,,pass,,"role=driver; permission lapa-licence-teaching, không commit ảnh",M1,2026-12-08,1cd8a9d3deb2
+A,A1,g03-c3,,pass,,check after: không có SCHEMA/EYE_AGGREGATE flag ở c3,M1,2026-12-08,1cd8a9d3deb2
+A,A2,g03-c3,,pass,,"125-139 closed, 124 và 140-141 half; duyệt trên job 38; không có người gán độc lập",M1,2026-12-08,1cd8a9d3deb2
+A,A3,g03-c3,,pass,,"174-192 tay che mắt trái, 228-254 che hai mắt, 296-329 và 360-394 khẩu trang: state=occluded",M1,2026-12-08,1cd8a9d3deb2
+A,A4,g03-c3,,pass,,manifest modality=synthetic_rgb,M1,2026-12-08,1cd8a9d3deb2
+A,A5,g03-c3,,pass,,review_reason=occlusion ở các đoạn che; partial_event ở 472-479,M1,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c3,,pass,,3 ảnh: face box + 7 cụm cùng group; mattrai f178 occluded/hand (false_positive trong review_log),M1,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c3,,pass,,Ảnh tổng hợp duyệt trên job 39; không có người gán độc lập,M1,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c3,,pass,,"role=driver, driver_id=drv-g03, permission perm-synth-0001",M1,2026-12-08,1cd8a9d3deb2
+B,B1,g03-c3,,pass,,"events.csv: yawn 55-84, eyes_closed 472-479",M1,2026-12-08,1cd8a9d3deb2
+B,B2,g03-c3,,pass,,yawn 55-84 đủ 30 frame; 125-139 (15 frame) không tạo event,M1,2026-12-08,1cd8a9d3deb2
+B,B3,g03-c3,,pass,,"yawn true từ 55, false từ 85",M1,2026-12-08,1cd8a9d3deb2
+B,B4,g03-c3,,pass,,"Duyệt state c3, không thấy event khác; không có người gán độc lập",M1,2026-12-08,1cd8a9d3deb2
+B,B5,g03-c3,,pass,,check after: không có flag chồng event,M1,2026-12-08,1cd8a9d3deb2
+B,B6,g03-c3,,pass,,Mắt bị che: eyes_closed_event=unknown; khẩu trang: yawn_event=unknown; 472-479 pending,M1,2026-12-08,1cd8a9d3deb2
+B,B7,g03-c3,,pass,,"events.csv sinh từ exports/after, guideline dms-lab-v1.1",M1,2026-12-08,1cd8a9d3deb2
+A,A6,g03-c3r,,pass,,"face box + 7 cụm cùng group, 50 điểm visible",M1,2026-12-08,1cd8a9d3deb2
+A,A7,g03-c3r,,pass,,M1 duyệt trên job 39; không có người gán độc lập,M1,2026-12-08,1cd8a9d3deb2
+A,A8,g03-c3r,,pass,,"role=driver; permission lapa-licence-teaching, không commit ảnh",M1,2026-12-08,1cd8a9d3deb2
